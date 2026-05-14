@@ -1,0 +1,23 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Large generated outputs (keep source CSV, ignore geocoded outputs)
+geocoding_audit.json
+polling_station_geocoded.csv
